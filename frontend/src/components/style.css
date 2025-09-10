@@ -13,7 +13,7 @@
 
 .header {
   grid-area: header;
-  background: green;
+  background: blue;
   color: white;
   display: flex;
   align-items: center;
